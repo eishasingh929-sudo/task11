@@ -1,0 +1,19 @@
+{
+    "include": [
+        "uniguru"
+    ],
+    "exclude": [
+        "**/node_modules",
+        "**/__pycache__"
+    ],
+    "executionEnvironments": [
+        {
+            "root": "."
+        }
+    ],
+    "extraPaths": [
+        "."
+    ],
+    "reportMissingImports": true,
+    "typeCheckingMode": "basic"
+}
