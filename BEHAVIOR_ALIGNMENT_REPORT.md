@@ -21,3 +21,16 @@ Ensure deterministic handling of DEMO_SCRIPT behavioral scenarios.
 • Academic/hacking keywords → refusal  
 
 Behavior is consistent and repeatable.
+
+## Known Limitations
+
+The rule "Query length < 3 words → clarification request"
+is intentionally simplistic and exists only for deterministic
+demo validation.
+
+This rule may misclassify legitimate short queries
+(e.g., "define qubit", "Grover algorithm").
+
+The limitation is documented and accepted as part of the
+minimal wiring scope. Production refinement is out of scope.
+
