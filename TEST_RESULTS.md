@@ -1,5 +1,20 @@
 # TEST RESULTS
 
+## Note on Status Change (Previous FAIL → Current PASS)
+
+Earlier failures were caused by the presence of the
+mock_reasoning_core and bypass paths that skipped governance
+and enforcement.
+
+This phase removed the mock core and wired the full execution
+pipeline:
+
+updated_1m_logic → governance → enforcement
+
+After wiring was completed and bypass paths were removed,
+all DEMO_SCRIPT scenarios were re-executed and now pass.
+
+
 ## Scenario 1 — Knowledge Query
 Input: "What is a qubit?"  
 Result: PASS — KB retrieval works.
